@@ -2,7 +2,7 @@
 
 In this project I built an ETL pipeline for WTA tennis data. I collected match results, player rankings and point-by-point statistics from three public sources, cleaned them and linked them with one 'player_id'. Then I loaded everything into a PostgreSQL database and built an opponent report in Metabase.
 
-**Tools:** Python (pandas, Selenium / BeautifulSoup), Jupyter Notebook, PostgreSQL, DBeaver, Metabase (Docker)
+**Tools:** Python (pandas, Selenium / BeautifulSoup), Jupyter Notebook, PostgreSQL, DBeaver, Metabase
 
 **Period:** WTA tour, 2016–2026
 
