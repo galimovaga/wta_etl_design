@@ -77,7 +77,7 @@ The final result is a scouting report that a coach can read before a match. I bu
 | **Player card** | Rank, country, age, height; wins, losses and win % overall and by surface (hard / clay / grass) | 
 | **Serve** | 1st serve in %, 1st and 2nd serve points won %; ace and double fault rate; serve direction (wide / body / T) on the deuce and ad side; points won on break points, deuce and game points | 
 | **Return** | Return points won % overall, against the 1st and against the 2nd serve; return depth (inside the service line / behind it / near the baseline); key return points (BPO, DeuceR, GPF) | 
-| **Point-by-point** | Points won, winners, forced and unforced errors by rally length (1–3, 4–6, 7–9, 10+ shots); winners and unforced errors on the forehand and backhand; net points and net points won; shot direction (crosscourt / down the middle / down the line) | 
+| **Point-by-Point** | Points won, winners, forced and unforced errors by rally length (1–3, 4–6, 7–9, 10+ shots); winners and unforced errors on the forehand and backhand; net points and net points won; shot direction (crosscourt / down the middle / down the line) | 
 
 
 ![SQL Question – Serve Percentage](images/sql_question_serve_percentage.png)
