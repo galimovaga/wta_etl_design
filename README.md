@@ -37,8 +37,8 @@ The data to answer these questions is available, but it is spread across differe
 
 | Source | How I got the data | 
 | --- | --- | 
-| WTA match files (TennisMyLife) | Import 11 CSV files from a local folder, one per season (2016–2026) |
-| [Tennis Abstract – WTA Rankings](https://tennisabstract.com/reports/wtaRankings.html) | Web scraping with Selenium and BeautifulSoup | 
+| [WTA match files (TennisMyLife)](https://stats.tennismylife.org/tennis-match-database) | Import 11 CSV files from a local folder, one per season (2016–2026) |
+| [WTA Rankings (Tennis Abstract)](https://tennisabstract.com/reports/wtaRankings.html) | Web scraping with Selenium and BeautifulSoup | 
 | [Match Charting Project](https://github.com/JeffSackmann/tennis_MatchChartingProject) | Import 10 files from the raw GitHub links | 
 
 ### Transform
